@@ -1,0 +1,62 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+locale: "fr"
+
+collections:
+  - name: "articles"
+    label: "Articles"
+    files:
+      - name: "articles_list"
+        label: "Tous les articles"
+        file: "data/articles.json"
+        fields:
+          - name: "items"
+            label: "Articles"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - label: "Identifiant (slug)"
+                name: "id"
+                widget: "string"
+                hint: "Slug unique sans espaces ni accents, ex: mon-article-2025"
+              - label: "Titre"
+                name: "title"
+                widget: "string"
+              - label: "Tag affiché"
+                name: "tag"
+                widget: "select"
+                options: ["Rencontre", "Savoir-faire", "Événement", "Partenariat"]
+              - label: "Catégorie (filtre)"
+                name: "category"
+                widget: "select"
+                options:
+                  - { label: "Rencontres", value: "rencontres" }
+                  - { label: "Événements", value: "evenements" }
+                  - { label: "Autres actus", value: "autres" }
+              - label: "Date affichée"
+                name: "date"
+                widget: "string"
+                hint: "Format libre, ex: 12 sept. 2024"
+              - label: "Date ISO"
+                name: "dt"
+                widget: "string"
+                hint: "Format YYYY-MM-DD, ex: 2024-09-12"
+              - label: "Auteur"
+                name: "author"
+                widget: "string"
+              - label: "Résumé (carte article)"
+                name: "excerpt"
+                widget: "text"
+              - label: "Légende image placeholder"
+                name: "img"
+                widget: "string"
+              - label: "Corps de l'article"
+                name: "body"
+                widget: "markdown"

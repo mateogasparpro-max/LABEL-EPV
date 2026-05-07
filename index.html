@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPV — Entreprise du Patrimoine Vivant | Label d'excellence français</title>
+  <meta name="description" content="Découvrez le label Entreprise du Patrimoine Vivant (EPV), marque de reconnaissance de l'État distinguant les entreprises aux savoir-faire artisanaux et industriels d'exception. Plus de 1 300 labellisés en France." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://labelepv.netlify.app/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Entreprise du Patrimoine Vivant" />
+  <meta property="og:url" content="https://labelepv.netlify.app/" />
+  <meta property="og:title" content="EPV — Entreprise du Patrimoine Vivant | Label d'excellence français" />
+  <meta property="og:description" content="Découvrez le label EPV, marque de reconnaissance de l'État distinguant les entreprises aux savoir-faire artisanaux et industriels d'exception. +1 300 labellisés dans toute la France." />
+  <meta property="og:image" content="https://labelepv.netlify.app/uploads/og-preview.jpg" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EPV — Entreprise du Patrimoine Vivant | Label d'excellence français" />
+  <meta name="twitter:description" content="Découvrez le label EPV, marque de reconnaissance de l'État distinguant les entreprises aux savoir-faire artisanaux et industriels d'exception." />
+  <meta name="twitter:image" content="https://labelepv.netlify.app/uploads/og-preview.jpg" />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://labelepv.netlify.app/#organization",
+        "name": "Entreprise du Patrimoine Vivant",
+        "alternateName": "Label EPV",
+        "url": "https://labelepv.netlify.app/",
+        "logo": "https://labelepv.netlify.app/uploads/logo-epv.png",
+        "description": "Le label Entreprise du Patrimoine Vivant est une marque de reconnaissance de l'État français distinguant les entreprises aux savoir-faire artisanaux et industriels d'exception.",
+        "sameAs": [
+          "https://www.linkedin.com/company/label-entreprise-du-patrimoine-vivant-epv-/",
+          "https://www.instagram.com/labelepv/",
+          "https://www.facebook.com/patrimoinevivant/",
+          "https://x.com/labelepv"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://labelepv.netlify.app/#website",
+        "url": "https://labelepv.netlify.app/",
+        "name": "Entreprise du Patrimoine Vivant — Label EPV",
+        "publisher": { "@id": "https://labelepv.netlify.app/#organization" },
+        "inLanguage": "fr-FR"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://labelepv.netlify.app/#webpage",
+        "url": "https://labelepv.netlify.app/",
+        "name": "EPV — Entreprise du Patrimoine Vivant | Label d'excellence français",
+        "isPartOf": { "@id": "https://labelepv.netlify.app/#website" },
+        "description": "Découvrez le label Entreprise du Patrimoine Vivant (EPV), marque de reconnaissance de l'État."
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;1,300&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red: rgb(193, 10, 38);
+      --gold: oklch(72% 0.07 68);
+      --font-title: 'Cormorant Garant', Georgia, serif;
+      --font-body: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    html, body {
+      width: 100%; height: 100%;
+      overflow: hidden;
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page { position: fixed; inset: 0; display: flex; flex-direction: column; }
+
+    .bg {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(160deg, rgba(8,5,3,0.72) 0%, rgba(12,10,8,0.60) 50%, rgba(6,4,2,0.78) 100%),
+        url("uploads/hero-bg.jpg") center center / cover no-repeat;
+    }
+    .bg.no-photo {
+      background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"),
+        linear-gradient(160deg, oklch(12% 0.015 30) 0%, oklch(18% 0.01 250) 50%, oklch(10% 0.008 30) 100%);
+      background-size: 300px 300px, cover;
+    }
+    .bg::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red); }
+    .bg::after {
+      content: ''; position: absolute; inset: 0; opacity: 0.035;
+      background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 59px, rgba(255,255,255,1) 59px, rgba(255,255,255,1) 60px),
+        repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(255,255,255,1) 59px, rgba(255,255,255,1) 60px);
+    }
+
+    /* NAV centré */
+    nav {
+      position: relative;
+      z-index: 10;
+      padding: 28px 56px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 96px;
+    }
+    .nav-left, .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-left { justify-self: end; }
+    .nav-right { justify-self: start; }
+    .nav-left a, .nav-right > li > a:not(.nav-cta) {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-left a:hover, .nav-right a:hover { color: #fff; }
+    .nav-cta {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #fff;
+      background: var(--red);
+      padding: 10px 22px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: rgb(155,8,30); }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      justify-self: center;
+    }
+    .brand-text { display: flex; flex-direction: column; gap: 2px; }
+    .brand-abbr {
+      font-family: var(--font-title);
+      font-size: 18px;
+      font-weight: 400;
+      color: #fff;
+      letter-spacing: 0.1em;
+      line-height: 1;
+    }
+    .brand-full {
+      font-size: 9px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.5);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    /* HERO */
+    .hero-center {
+      flex: 1;
+      position: relative;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-end;
+      padding: 0 56px 72px;
+    }
+    .hero-eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+    .hero-eyebrow-line { width: 24px; height: 1px; background: var(--gold); }
+    .hero-eyebrow-text {
+      font-size: 10px; font-weight: 400; letter-spacing: 0.3em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: clamp(48px, 6.5vw, 92px);
+      font-weight: 300;
+      line-height: 1.06;
+      color: #fff;
+      max-width: 680px;
+      margin-bottom: 32px;
+    }
+    .hero-title em { font-style: italic; color: rgba(255,255,255,0.85); }
+    .hero-tagline {
+      font-size: 14px; font-weight: 300; letter-spacing: 0.06em;
+      color: rgba(255,255,255,0.6);
+      max-width: 400px; line-height: 1.75;
+    }
+
+    /* PANNEAU ARTICLES */
+    .articles-panel {
+      position: absolute;
+      right: 56px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 280px;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: rgba(255,255,255,0.08);
+    }
+    .articles-panel-header { background: var(--red); padding: 12px 20px; }
+    .articles-panel-header span {
+      font-size: 9px; font-weight: 500; letter-spacing: 0.28em;
+      text-transform: uppercase; color: rgba(255,255,255,0.85);
+    }
+    .article-item {
+      background: rgba(10,8,6,0.72);
+      backdrop-filter: blur(16px);
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: background 0.2s;
+    }
+    .article-item:last-child { border-bottom: none; }
+    .article-item:hover { background: rgba(20,16,12,0.85); }
+    .article-tag {
+      font-size: 9px; font-weight: 500; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--gold);
+    }
+    .article-title {
+      font-family: var(--font-title);
+      font-size: 14px; font-weight: 400; line-height: 1.35;
+      color: rgba(255,255,255,0.9);
+    }
+    .article-date { font-size: 10px; font-weight: 300; color: rgba(255,255,255,0.35); }
+    .articles-panel-footer {
+      background: rgba(10,8,6,0.72);
+      backdrop-filter: blur(16px);
+      padding: 12px 20px;
+      display: flex; justify-content: flex-end;
+    }
+    .articles-panel-link {
+      font-size: 10px; font-weight: 500; letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      text-decoration: none;
+      display: flex; align-items: center; gap: 6px;
+      transition: color 0.2s;
+    }
+    .articles-panel-link:hover { color: #fff; }
+
+    /* BOTTOM */
+    .bottom-bar {
+      position: relative; z-index: 10;
+      display: flex; align-items: flex-end; justify-content: space-between;
+      padding: 0 56px 36px;
+    }
+    .rf-mention {
+      font-size: 9px; font-weight: 300; letter-spacing: 0.22em;
+      text-transform: uppercase; color: rgba(255,255,255,0.25);
+    }
+    .social-links { display: flex; align-items: center; gap: 20px; }
+    .social-link {
+      display: flex; align-items: center; gap: 7px;
+      text-decoration: none; color: rgba(255,255,255,0.45);
+      transition: color 0.2s;
+    }
+    .social-link:hover { color: #fff; }
+    .social-link span {
+      font-size: 10px; font-weight: 400; letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .social-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.15); }
+
+    .nav-toggle { display: none; }
+
+    @media (max-width: 768px) {
+      html, body { overflow: auto; height: auto; }
+      .page { position: relative; min-height: 100vh; }
+      .bg { position: fixed; }
+
+      nav { padding: 0 20px; display: flex; justify-content: space-between; align-items: center; gap: 0; }
+      .nav-left { display: none; }
+      .nav-right {
+        position: fixed; top: 72px; left: 0; right: 0;
+        flex-direction: column; align-items: stretch;
+        background: rgba(8,6,4,0.97); backdrop-filter: blur(16px);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding: 16px 24px 24px; gap: 0; z-index: 200;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+        display: none;
+      }
+      .nav-right.open { display: flex; }
+      .nav-right > li { border-bottom: 1px solid rgba(255,255,255,0.08); }
+      .nav-right > li > a:not(.nav-cta) { display: block; padding: 16px 0; font-size: 13px; color: rgba(255,255,255,0.8); }
+      .nav-cta { margin-top: 16px; text-align: center; padding: 14px 20px; display: block; }
+      .nav-toggle { display: flex; align-items: center; justify-content: center; background: none; border: none; cursor: pointer; color: rgba(255,255,255,0.8); padding: 8px; }
+
+      .hero-center { padding: 48px 24px 56px; justify-content: flex-start; min-height: 80vh; }
+      .hero-title { font-size: clamp(38px, 10vw, 68px); }
+      .hero-tagline { font-size: 14px; }
+
+      .articles-panel {
+        position: static; transform: none;
+        width: 100%; right: auto; top: auto;
+        margin: 0;
+      }
+
+      .bottom-bar { padding: 0 24px 32px; flex-direction: column; align-items: flex-start; gap: 20px; }
+      .social-links { flex-wrap: wrap; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+  <div class="bg" aria-hidden="true"></div>
+
+  <nav aria-label="Navigation principale">
+    <ul class="nav-left">
+      <li><a href="label.html">Le Label</a></li>
+    </ul>
+    <a href="index.html" class="brand" aria-label="EPV Accueil">
+      <img src="uploads/logo-epv.png" alt="Logo EPV" style="height:52px;width:52px;object-fit:contain;display:block;flex-shrink:0;border-radius:50%;" />
+      <div class="brand-text">
+        <span class="brand-abbr">EPV</span>
+        <span class="brand-full">Entreprise du Patrimoine Vivant</span>
+      </div>
+    </a>
+    <ul class="nav-right">
+      <li><a href="actualites.html">Actualités</a></li>
+      <li><a href="candidater.html" class="nav-cta">Candidater</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+      <svg id="icon-menu" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 5h16M2 10h16M2 15h16" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <svg id="icon-close" width="20" height="20" viewBox="0 0 20 20" fill="none" style="display:none"><path d="M4 4l12 12M16 4L4 16" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+
+  <div class="hero-center">
+    <div class="hero-eyebrow" aria-hidden="true">
+      <span class="hero-eyebrow-line"></span>
+      <span class="hero-eyebrow-text">Label d'excellence — République Française</span>
+    </div>
+    <h1 class="hero-title">
+      L'<em>excellence</em><br>
+      des savoir-faire<br>
+      français
+    </h1>
+    <p class="hero-tagline">
+      Une marque de reconnaissance de l'État distinguant les entreprises aux techniques artisanales et industrielles d'exception.
+    </p>
+  </div>
+
+  <aside class="articles-panel" aria-label="Dernières actualités">
+    <div class="articles-panel-header"><span>Dernières actualités</span></div>
+    <div id="panel-items">
+      <!-- Placeholders affichés avant chargement -->
+      <div class="article-item article-item-skeleton"><span class="article-tag">—</span><span class="article-title" style="background:rgba(255,255,255,0.07);color:transparent;border-radius:2px;">Chargement…</span><span class="article-date"></span></div>
+      <div class="article-item article-item-skeleton"><span class="article-tag">—</span><span class="article-title" style="background:rgba(255,255,255,0.07);color:transparent;border-radius:2px;">Chargement…</span><span class="article-date"></span></div>
+      <div class="article-item article-item-skeleton"><span class="article-tag">—</span><span class="article-title" style="background:rgba(255,255,255,0.07);color:transparent;border-radius:2px;">Chargement…</span><span class="article-date"></span></div>
+    </div>
+    <div class="articles-panel-footer">
+      <a href="actualites.html" class="articles-panel-link">
+        Tous les articles
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <div class="bottom-bar">
+    <p class="rf-mention">Ministère de l'Économie et des Finances — République Française</p>
+    <nav class="social-links" aria-label="Réseaux sociaux">
+      <a href="https://www.linkedin.com/company/label-entreprise-du-patrimoine-vivant-epv-/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn EPV">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 10v7M7 7v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M11 17v-4c0-1.1.9-2 2-2s2 .9 2 2v4M11 10v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <div class="social-sep"></div>
+      <a href="https://www.instagram.com/labelepv/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram EPV">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        <span>Instagram</span>
+      </a>
+      <div class="social-sep"></div>
+      <a href="https://www.facebook.com/patrimoinevivant/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook EPV">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M13 21v-7h2.5l.5-3H13V9.5c0-.83.67-1.5 1.5-1.5H16V5h-2a4 4 0 0 0-4 4v2H8v3h2v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Facebook</span>
+      </a>
+      <div class="social-sep"></div>
+      <a href="https://x.com/labelepv" target="_blank" rel="noopener" class="social-link" aria-label="X EPV">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+    </nav>
+  </div>
+</div>
+
+<script>
+  var t = document.getElementById('nav-toggle');
+  if (t) { t.addEventListener('click', function() {
+    var n = document.querySelector('.nav-right');
+    var open = n.classList.toggle('open');
+    document.getElementById('icon-menu').style.display = open ? 'none' : 'block';
+    document.getElementById('icon-close').style.display = open ? 'block' : 'none';
+  }); }
+</script>
+<script>
+  const bg = document.querySelector('.bg');
+  const img = new Image();
+  img.src = 'uploads/hero-bg.jpg';
+  img.onerror = () => bg.classList.add('no-photo');
+</script>
+<script src="articles-data.js"></script>
+<script>
+  function renderPanel() {
+    var articles = window.EPV_ARTICLES || [];
+    var top3 = articles.slice(0, 3);
+    var html = top3.map(function(a) {
+      return '<a href="article.html?id=' + a.id + '" class="article-item">'
+        + '<span class="article-tag">' + a.tag + '</span>'
+        + '<span class="article-title">' + a.title + '</span>'
+        + '<span class="article-date">' + a.date + '</span>'
+        + '</a>';
+    }).join('');
+    document.getElementById('panel-items').innerHTML = html || '<div class="article-item"><span class="article-title" style="color:rgba(255,255,255,0.4)">Aucun article disponible.</span></div>';
+  }
+  // Rendu immédiat avec données intégrées
+  renderPanel();
+  // Mise à jour si le JSON distant charge une version plus récente
+  if (window.EPV_DATA_READY) {
+    window.EPV_DATA_READY.then(function() { renderPanel(); });
+  }
+</script>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", function(user) {
+      if (!user) {
+        window.netlifyIdentity.on("login", function() {
+          document.location.href = "/admin/";
+        });
+      }
+    });
+  }
+</script>
+</body>
+</html>
